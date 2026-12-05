@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **15** digests · **24** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **16** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:18 | 1 | [2026-12-05_0918.md](2026-12-05_0918.md) | Первый за 30 лет завод Hyundai запустили в Южной Корее |
 | 09:00 | 2 | [2026-12-05_0900.md](2026-12-05_0900.md) | Meet the face behind a viral AI chatbot |
 | 08:15 | 4 | [2026-12-05_0815.md](2026-12-05_0815.md) | OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto |
 | 07:56 | 1 | [2026-12-05_0756.md](2026-12-05_0756.md) | IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le téle… |
