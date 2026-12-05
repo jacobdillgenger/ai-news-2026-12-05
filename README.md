@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **41** digests · **102** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **42** digests · **104** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:05 | 2 | [2026-12-05_2005.md](2026-12-05_2005.md) | Снова энтузиасты сделали всё вместо Nvidia. Новый мод повышает производительность DLSS на… |
 | 19:44 | 1 | [2026-12-05_1944.md](2026-12-05_1944.md) | OpenAI и Anthropic подтвердили: их ИИ нашёл слабые места в шифровании, на котором зиждетс… |
 | 19:27 | 1 | [2026-12-05_1927.md](2026-12-05_1927.md) | Мы вас предупредили. OpenAI и Anthropic выступили с совместным заявлением — передовые мод… |
 | 18:59 | 8 | [2026-12-05_1859.md](2026-12-05_1859.md) | В России разрабатывают стиральную машину для космонавтов и космический душ |
