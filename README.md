@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **24** digests · **51** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **25** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:00 | 1 | [2026-12-05_1300.md](2026-12-05_1300.md) | WireGuard v2: VPN-Entwickler will der KI zuvorkommen |
 | 12:30 | 3 | [2026-12-05_1230.md](2026-12-05_1230.md) | AI Can Build Almost Anything. But Can It Make It Good? |
 | 12:06 | 6 | [2026-12-05_1206.md](2026-12-05_1206.md) | Китайские хакеры могут похитить новейшие ИИ-модели Anthropic и OpenAI, уверены эксперты |
 | 11:49 | 1 | [2026-12-05_1149.md](2026-12-05_1149.md) | Liam Byrne Seeks Confidential METR Report After Anthropic Refusal |
