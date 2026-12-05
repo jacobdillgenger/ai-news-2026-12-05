@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **22** digests · **42** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **23** digests · **48** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:06 | 6 | [2026-12-05_1206.md](2026-12-05_1206.md) | Китайские хакеры могут похитить новейшие ИИ-модели Anthropic и OpenAI, уверены эксперты |
 | 11:49 | 1 | [2026-12-05_1149.md](2026-12-05_1149.md) | Liam Byrne Seeks Confidential METR Report After Anthropic Refusal |
 | 11:33 | 1 | [2026-12-05_1133.md](2026-12-05_1133.md) | OpenAI's latest AI models can now break into a complex simulated network without any huma… |
 | 11:16 | 5 | [2026-12-05_1116.md](2026-12-05_1116.md) | Anthropic refuses to give the UK Parliament an unredacted METR safety report |
