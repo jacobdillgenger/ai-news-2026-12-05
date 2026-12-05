@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **104** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **105** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:22 | 1 | [2026-12-05_2022.md](2026-12-05_2022.md) | Anthropic and OpenAI say they are speeding up implementation of AI safeguards |
 | 20:05 | 2 | [2026-12-05_2005.md](2026-12-05_2005.md) | Снова энтузиасты сделали всё вместо Nvidia. Новый мод повышает производительность DLSS на… |
 | 19:44 | 1 | [2026-12-05_1944.md](2026-12-05_1944.md) | OpenAI и Anthropic подтвердили: их ИИ нашёл слабые места в шифровании, на котором зиждетс… |
 | 19:27 | 1 | [2026-12-05_1927.md](2026-12-05_1927.md) | Мы вас предупредили. OpenAI и Anthropic выступили с совместным заявлением — передовые мод… |
