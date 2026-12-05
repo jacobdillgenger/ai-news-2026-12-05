@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:17 | 1 | [2026-12-05_0617.md](2026-12-05_0617.md) | Cédric Villani, médaille Fields : face à l’IA, « il faut retaper le grand édifice mathéma… |
 | 03:28 | 2 | [2026-12-05_0328.md](2026-12-05_0328.md) | OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture |
 | 02:46 | 1 | [2026-12-05_0246.md](2026-12-05_0246.md) | In new SEC filing, Nvidia faults its own bosses as Huang probe continues |
 | 02:22 | 2 | [2026-12-05_0222.md](2026-12-05_0222.md) | OpenAI Has a New North Star, and It’s Not More Users |
