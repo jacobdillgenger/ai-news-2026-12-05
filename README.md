@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **101** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **102** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:44 | 1 | [2026-12-05_1944.md](2026-12-05_1944.md) | OpenAI и Anthropic подтвердили: их ИИ нашёл слабые места в шифровании, на котором зиждетс… |
 | 19:27 | 1 | [2026-12-05_1927.md](2026-12-05_1927.md) | Мы вас предупредили. OpenAI и Anthropic выступили с совместным заявлением — передовые мод… |
 | 18:59 | 8 | [2026-12-05_1859.md](2026-12-05_1859.md) | В России разрабатывают стиральную машину для космонавтов и космический душ |
 | 18:14 | 1 | [2026-12-05_1814.md](2026-12-05_1814.md) | China will soziale Interaktion mit Humanoiden regulieren |
