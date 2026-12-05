@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **28** digests · **67** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **29** digests · **68** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:35 | 1 | [2026-12-05_1435.md](2026-12-05_1435.md) | Rival AI labs Anthropic and OpenAI are working together to figure out when new models bec… |
 | 14:20 | 2 | [2026-12-05_1420.md](2026-12-05_1420.md) | Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs b… |
 | 13:52 | 5 | [2026-12-05_1352.md](2026-12-05_1352.md) | Что на это скажет Илон Маск? Газопровод к гигантскому дата-центру Colossus 2 устроил круп… |
 | 13:29 | 8 | [2026-12-05_1329.md](2026-12-05_1329.md) | Why has MI6 chief issued warnings about Russian AI cyber-attacks? |
