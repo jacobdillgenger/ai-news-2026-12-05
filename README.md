@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **45** digests · **111** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **46** digests · **114** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:23 | 3 | [2026-12-05_2123.md](2026-12-05_2123.md) | OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threa… |
 | 21:00 | 3 | [2026-12-05_2100.md](2026-12-05_2100.md) | OpenAI and Anthropic found ‘weaknesses’ in internet cryptography |
 | 20:39 | 3 | [2026-12-05_2039.md](2026-12-05_2039.md) | OpenAI und Anthropic bestätigen offiziell ihre Rolle bei KI-Kryptografie-Funden |
 | 20:22 | 1 | [2026-12-05_2022.md](2026-12-05_2022.md) | Anthropic and OpenAI say they are speeding up implementation of AI safeguards |
