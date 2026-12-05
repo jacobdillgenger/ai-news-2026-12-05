@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **33** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **35** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:39 | 2 | [2026-12-05_1039.md](2026-12-05_1039.md) | Huawei становится китайской Nvidia: компания готовит мощный ускоритель Ascend 980 384 ГБ… |
 | 10:22 | 5 | [2026-12-05_1022.md](2026-12-05_1022.md) | Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? |
 | 10:05 | 3 | [2026-12-05_1005.md](2026-12-05_1005.md) | OpenAIs GPT-6 Astra knackt schwerstes Cyber-Testnetz des britischen AI Security Institute… |
 | 09:18 | 1 | [2026-12-05_0918.md](2026-12-05_0918.md) | Первый за 30 лет завод Hyundai запустили в Южной Корее |
