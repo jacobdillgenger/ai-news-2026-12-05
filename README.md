@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **91** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **92** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:14 | 1 | [2026-12-05_1814.md](2026-12-05_1814.md) | China will soziale Interaktion mit Humanoiden regulieren |
 | 17:52 | 3 | [2026-12-05_1752.md](2026-12-05_1752.md) | New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI |
 | 17:22 | 2 | [2026-12-05_1722.md](2026-12-05_1722.md) | Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenA… |
 | 16:58 | 3 | [2026-12-05_1658.md](2026-12-05_1658.md) | Die "Bitter Lesson" erreicht die Agenten-Harnesses |
