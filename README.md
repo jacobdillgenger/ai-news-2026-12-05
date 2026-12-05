@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **41** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **42** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:49 | 1 | [2026-12-05_1149.md](2026-12-05_1149.md) | Liam Byrne Seeks Confidential METR Report After Anthropic Refusal |
 | 11:33 | 1 | [2026-12-05_1133.md](2026-12-05_1133.md) | OpenAI's latest AI models can now break into a complex simulated network without any huma… |
 | 11:16 | 5 | [2026-12-05_1116.md](2026-12-05_1116.md) | Anthropic refuses to give the UK Parliament an unredacted METR safety report |
 | 10:39 | 2 | [2026-12-05_1039.md](2026-12-05_1039.md) | Huawei становится китайской Nvidia: компания готовит мощный ускоритель Ascend 980 384 ГБ… |
