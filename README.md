@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **116** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **117** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:05 | 1 | [2026-12-05_2305.md](2026-12-05_2305.md) | U.K. Spy Chief Calls For AI ‘Crisis Hotlines’ With China |
 | 21:57 | 2 | [2026-12-05_2157.md](2026-12-05_2157.md) | OpenAI and Anthropic say their discovery prompted US encryption warning |
 | 21:23 | 3 | [2026-12-05_2123.md](2026-12-05_2123.md) | OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threa… |
 | 21:00 | 3 | [2026-12-05_2100.md](2026-12-05_2100.md) | OpenAI and Anthropic found ‘weaknesses’ in internet cryptography |
