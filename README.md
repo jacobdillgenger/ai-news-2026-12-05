@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **33** digests · **78** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **34** digests · **83** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:40 | 5 | [2026-12-05_1640.md](2026-12-05_1640.md) | Doordash confirms hackers used AI tools to breach customer data across four countries |
 | 16:12 | 1 | [2026-12-05_1612.md](2026-12-05_1612.md) | How to train your robot, with Odyssey CEO Oliver Cameron |
 | 15:38 | 2 | [2026-12-05_1538.md](2026-12-05_1538.md) | Cloud 2.0 builds AI primitives as agents become developers |
 | 15:16 | 5 | [2026-12-05_1516.md](2026-12-05_1516.md) | ЦРУ, ФБР и даже Минсельхоз — в США подозревают, что за серией взломов стоят китайские хак… |
