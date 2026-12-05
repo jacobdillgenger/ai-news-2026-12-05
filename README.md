@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **119** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **121** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:58 | 2 | [2026-12-05_2358.md](2026-12-05_2358.md) | SpaceX получила гигантские топливные баки для Starship (их сделали в Индии) |
 | 23:42 | 1 | [2026-12-05_2342.md](2026-12-05_2342.md) | SpaceX меняет географию производства Starlink — производство «тарелок» спутниковой связи… |
 | 23:21 | 1 | [2026-12-05_2321.md](2026-12-05_2321.md) | Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung |
 | 23:05 | 1 | [2026-12-05_2305.md](2026-12-05_2305.md) | U.K. Spy Chief Calls For AI ‘Crisis Hotlines’ With China |
