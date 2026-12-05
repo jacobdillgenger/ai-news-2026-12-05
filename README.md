@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **25** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **26** digests · **60** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:29 | 8 | [2026-12-05_1329.md](2026-12-05_1329.md) | Why has MI6 chief issued warnings about Russian AI cyber-attacks? |
 | 13:00 | 1 | [2026-12-05_1300.md](2026-12-05_1300.md) | WireGuard v2: VPN-Entwickler will der KI zuvorkommen |
 | 12:30 | 3 | [2026-12-05_1230.md](2026-12-05_1230.md) | AI Can Build Almost Anything. But Can It Make It Good? |
 | 12:06 | 6 | [2026-12-05_1206.md](2026-12-05_1206.md) | Китайские хакеры могут похитить новейшие ИИ-модели Anthropic и OpenAI, уверены эксперты |
