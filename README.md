@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **36** digests · **88** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **37** digests · **91** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:52 | 3 | [2026-12-05_1752.md](2026-12-05_1752.md) | New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI |
 | 17:22 | 2 | [2026-12-05_1722.md](2026-12-05_1722.md) | Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenA… |
 | 16:58 | 3 | [2026-12-05_1658.md](2026-12-05_1658.md) | Die "Bitter Lesson" erreicht die Agenten-Harnesses |
 | 16:40 | 5 | [2026-12-05_1640.md](2026-12-05_1640.md) | Doordash confirms hackers used AI tools to breach customer data across four countries |
