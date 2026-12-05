@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **11** digests · **16** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **12** digests · **17** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:02 | 1 | [2026-12-05_0702.md](2026-12-05_0702.md) | Anthropic investor calls for global AI regulations or risk extinction |
 | 06:46 | 1 | [2026-12-05_0646.md](2026-12-05_0646.md) | Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par d… |
 | 06:17 | 1 | [2026-12-05_0617.md](2026-12-05_0617.md) | Cédric Villani, médaille Fields : face à l’IA, « il faut retaper le grand édifice mathéma… |
 | 03:28 | 2 | [2026-12-05_0328.md](2026-12-05_0328.md) | OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture |
