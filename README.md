@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **60** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **65** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:52 | 5 | [2026-12-05_1352.md](2026-12-05_1352.md) | Что на это скажет Илон Маск? Газопровод к гигантскому дата-центру Colossus 2 устроил круп… |
 | 13:29 | 8 | [2026-12-05_1329.md](2026-12-05_1329.md) | Why has MI6 chief issued warnings about Russian AI cyber-attacks? |
 | 13:00 | 1 | [2026-12-05_1300.md](2026-12-05_1300.md) | WireGuard v2: VPN-Entwickler will der KI zuvorkommen |
 | 12:30 | 3 | [2026-12-05_1230.md](2026-12-05_1230.md) | AI Can Build Almost Anything. But Can It Make It Good? |
