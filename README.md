@@ -1,10 +1,11 @@
 # AI News · 5 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **9** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **11** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:22 | 2 | [2026-12-05_0222.md](2026-12-05_0222.md) | OpenAI Has a New North Star, and It’s Not More Users |
 | 01:57 | 1 | [2026-12-05_0157.md](2026-12-05_0157.md) | Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles in… |
 | 01:31 | 1 | [2026-12-05_0131.md](2026-12-05_0131.md) | NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses |
 | 01:16 | 3 | [2026-12-05_0116.md](2026-12-05_0116.md) | OpenAI’s annualized revenue reportedly hovers at $50B |
